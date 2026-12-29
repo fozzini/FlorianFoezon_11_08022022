@@ -4,6 +4,8 @@
 
 🇫🇷 Site de location immobilière réalisé avec React.
 
+<p dir="rtl">🇸🇦 موقع لتأجير العقارات مبني باستخدام React.</p>
+
 ## Features
 
 - Property list and one page per property
